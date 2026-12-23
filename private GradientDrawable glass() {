@@ -126,18 +126,4 @@ public class MainActivity extends Activity {
     private void addDock(LinearLayout dock, String label, Intent intent) {
         TextView t = new TextView(this);
         t.setText(label);
-        t.setTextSize(30);
-        t.setGravity(Gravity.CENTER);
-        t.setOnClickListener(v -> open(intent));
-        dock.addView(t, new LinearLayout.LayoutParams(0, dp(56), 1));
-    }
-
-    private void open(Intent i) {
-        try {
-            startActivity(i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
-        } catch (Exception e) {
-            Toast.makeText(this, "उघडता आले नाही", Toast.LENGTH_SHORT).show();
-        }
-    }
-
-    private GradientDrawable glass() {
+        t.setTextSize
